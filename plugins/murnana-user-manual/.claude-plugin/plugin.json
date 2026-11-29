@@ -1,0 +1,16 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "murnana-user-manual",
+  "description": "ユーザーマニュアルとリリースノートを書く、査読するセット",
+  "license": "0BSD",
+  "repository": "https://github.com/murnana/murnana-claude-code-plugin/",
+  "keywords": [
+    "manual",
+    "release notes",
+    "Japanese"
+  ],
+  "defaultEnabled": false,
+  "author": {
+    "name": "murnana"
+  }
+}
