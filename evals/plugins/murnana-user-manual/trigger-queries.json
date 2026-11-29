@@ -1,0 +1,23 @@
+[
+  {"query": "リリースノートを書いて。前回のタグからの変更をまとめて", "should_trigger": true},
+  {"query": "v3.0.0 の変更点を、ユーザーに伝わる日本語にして", "should_trigger": true},
+  {"query": "今週のアップデート内容をお知らせ用にまとめたい。コミット履歴から", "should_trigger": true},
+  {"query": "このPR一覧から、アプリのストアに載せる更新情報を書いてください", "should_trigger": true},
+  {"query": "来週リリースなんだけど、お客さん向けの更新のお知らせ文を作っておいて", "should_trigger": true},
+  {"query": "release notes for 1.8 in Japanese please, for non-engineers", "should_trigger": true},
+  {"query": "前のバージョンからの変更を、専門用語なしで説明する文章が欲しい", "should_trigger": true},
+  {"query": "git log を見て、今回何が変わったか利用者向けに箇条書きにして", "should_trigger": true},
+  {"query": "リリース作業の最後に、今回の改善点と修正点を日本語でまとめといて", "should_trigger": true},
+  {"query": "この差分を使ってバージョン 2.1 の「新機能・修正」一覧を作って", "should_trigger": true},
+  {"query": "初めて使う人向けの操作マニュアルを書いて", "should_trigger": false},
+  {"query": "git log で最近のコミットを見せて", "should_trigger": false},
+  {"query": "CHANGELOG.md に今回の変更を追記してコミットして", "should_trigger": false},
+  {"query": "GitHub Release を作成して v1.2.0 を公開して", "should_trigger": false},
+  {"query": "このプルリクエストの説明文を書いて", "should_trigger": false},
+  {"query": "コミットメッセージを日本語で書いて", "should_trigger": false},
+  {"query": "セマンティックバージョニングで次はいくつにすべき？", "should_trigger": false},
+  {"query": "このマニュアルを初めて読む人の目線で査読して", "should_trigger": false},
+  {"query": "社内向けの障害報告書を書いて", "should_trigger": false},
+  {"query": "READMEのインストール手順を更新して", "should_trigger": false},
+  {"query": "CHANGELOG.md の Unreleased に今回の変更を Added / Fixed で整理して", "should_trigger": false}
+]

@@ -170,6 +170,17 @@
       },
       "description": "TypeScript開発用ツールキット(コードコメントとTSDocを書く・見直すスキル、コードレビューとテストケースを書くスキルとサブエージェント)",
       "version": "0.1.0"
+    },
+    {
+      "name": "murnana-user-manual",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/murnana/murnana-claude-code-plugin.git",
+        "path": "plugins/murnana-user-manual",
+        "sha": "1b9af7db755cff12389be7926beec81238b6c04b"
+      },
+      "description": "ユーザーマニュアルとリリースノートを書く、査読するセット",
+      "version": "0.0.1"
     }
   ]
 }
