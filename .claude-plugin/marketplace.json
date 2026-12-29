@@ -188,7 +188,8 @@
         "source": "git-subdir",
         "url": "https://github.com/murnana/unity-guidgraph.git",
         "path": "claude-plugins",
-        "ref": "v0.3.0"
+        "ref": "v0.3.0",
+        "sha": "eb2b9cda2ea7f47ce16d4cb94296bdb4fcb4d83e"
       },
       "description": "Unityプロジェクトの依存関係グラフ(SQLite)をMCPで照会します",
       "version": "0.3.0"
