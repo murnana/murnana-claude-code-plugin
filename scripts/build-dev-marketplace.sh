@@ -6,7 +6,8 @@
 # this repository's plugins at the develop branch, so installs track develop by
 # commit SHA.
 # channels/dev/extra-plugins.json lists plugins published only on the dev channel (for example
-# from other repositories); they are appended unchanged.
+# from other repositories); they are appended unchanged and replace a stable
+# entry of the same name.
 # See .claude/rules/release-channels.md for why.
 set -eu
 
@@ -24,7 +25,7 @@ generated=$(jq --arg url "$self_url" --slurpfile extra "$extra" '
       then del(.version, .source.sha) | .source.ref = "develop"
       else .
       end)
-  | .plugins += $extra[0]
+  | .plugins |= map(select(.name as $n | all($extra[0][]; .name != $n))) + $extra[0]
 ' "$stable")
 
 if [ "${1:-}" = "--check" ]; then
