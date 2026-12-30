@@ -177,7 +177,7 @@
         "source": "git-subdir",
         "url": "https://github.com/murnana/murnana-claude-code-plugin.git",
         "path": "plugins/murnana-user-manual",
-        "sha": "6f18452a7175d9b7f58fc698f59c3aa88ce83cb9"
+        "sha": "1b9af7db755cff12389be7926beec81238b6c04b"
       },
       "description": "ユーザーマニュアルとリリースノートを書く、査読するセット",
       "version": "0.0.1"
