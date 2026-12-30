@@ -40,7 +40,7 @@ claude plugin install <plugin-name>@murnana-claude-code-plugin-dev
 
 - アーリーアクセス版は未リリースの変更を含み、予告なく変わったり壊れたりします。
 - `develop` にコミットが入るたびに、変更のないプラグインにも更新が届きます。
-- アーリーアクセス版には、正式版にはない `unity-guidgraph`（[murnana/unity-guidgraph](https://github.com/murnana/unity-guidgraph) の `develop` を追従）も含まれます。
+- アーリーアクセス版の `unity-guidgraph` は、[murnana/unity-guidgraph](https://github.com/murnana/unity-guidgraph) の `develop` を追従します。
 - 同じプラグインを両方のマーケットプレイスから入れないでください。名前が重なり、片方のフックが動かなくなります。切り替えるときは、先に `claude plugin uninstall <plugin-name>@<今のマーケットプレイス>` で外してから、もう一方から入れます。
 - どちらのマーケットプレイスも、自動更新は既定でオフです。`/plugin` の **Marketplaces** で **Enable auto-update** を選ぶか、`claude plugin marketplace update <マーケットプレイス名>` で更新します。
 
@@ -56,6 +56,7 @@ claude plugin install <plugin-name>@murnana-claude-code-plugin-dev
 | `murnana-unity-package` | Unity Package Manager (UPM) パッケージの保守支援。`/murnana-unity-package:changelog-write` で Unity のバージョニング規則に沿った CHANGELOG.md の作成・追記とリリース（`package.json` の版更新を含む） |
 | `murnana-unity` | Unity Editor の操作支援。`/murnana-unity:launch` で Unity プロジェクトを指定プラットフォームで起動（最初に指定したプラットフォームを既定として保存）、`terms-checker` エージェントで Unity の規約への適合を点検 |
 | `murnana-user-manual` | 初めて使う人向けの文章の作成支援。`/murnana-user-manual:manual-write` で説明書の作成、`/murnana-user-manual:manual-review` で査読、`/murnana-user-manual:release-notes-write` で利用者向けリリースノートの作成 |
+| `unity-guidgraph` | Unity プロジェクトの依存関係グラフの照会（[murnana/unity-guidgraph](https://github.com/murnana/unity-guidgraph)）。別途 `guidgraph` のインストールが必要。`/unity-guidgraph:search-graph` で検索、`/unity-guidgraph:update-graph` でグラフを更新 |
 
 ## 開発
 
